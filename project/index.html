@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="nl" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vuurplaat Vis — Menu</title>
+    <!-- Laad Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Aangepaste lettertype en basisstijl */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+
+        body {
+            font-family: 'Inter', sans-serif;
+            color: #ffffff;
+            /* Text color remains white */
+            min-height: 100vh;
+            overflow-x: hidden;
+
+            /* --- NEW BACKGROUND IMAGE CONFIGURATION (Replace URL below) --- */
+            background-image: url('image/background.jpg');
+            background-size: cover;
+            background-attachment: fixed;
+            /* Image doesn't scroll with content */
+            background-position: center center;
+            background-color: #000000;
+            /* Fallback color */
+            position: relative;
+            /* ---------------------------------------------------------------- */
+        }
+
+        /* Dark overlay to enhance text readability over the image */
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.4);
+            /* 40% dark overlay */
+            z-index: -2;
+        }
+
+        /* Glazen Item Stijl - met 40% transparantie */
+        .glass-item {
+            /* The requested 40% opacity on dark cyan */
+            background-color: rgba(8, 51, 68, 0.4);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+            backdrop-filter: blur(2px);
+        }
+
+        .glass-item:hover {
+            /* Slight lift and less transparency on hover */
+            background-color: rgba(6, 45, 59, 0.5);
+            transform: scale(1.03);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+        }
+
+        /* Sectie Container Glazen Stijl */
+        .glass-section {
+            background-color: rgba(0, 0, 0, 0.3);
+            backdrop-filter: blur(4px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.7);
+        }
+    </style>
+</head>
+
+<body class="text-white">
+
+    <!-- REMOVED: The old deep-water-background div (now handled by the body style) -->
+
+    <!-- Header - Donker Cyaan/Blauwe Header met Glaseffect -->
+    <header class="sticky top-0 z-50 p-4 flex items-center bg-cyan-900/80 backdrop-blur-sm h-24 shadow-2xl">
+
+        <!-- START: LOGO PLACEHOLDER -->
+        <img src="image/logo.png" alt="Vuurplaat Vis Logo"
+            class="h-14 w-14 rounded-full object-cover mr-3 border-2 border-cyan-400 shadow-lg" />
+        <!-- END: LOGO PLACEHOLDER -->
+
+        <h1 class="text-3xl font-extrabold tracking-wide text-white drop-shadow-lg">Vuurplaat Vis Menu</h1>
+    </header>
+
+    <main class="p-4 md:p-6 lg:p-8">
+        <div class="max-w-3xl mx-auto grid gap-8 grid-cols-1">
+
+            <!-- 1. Vis menu's (uitgebreide pakketten) -->
+            <section class="p-5 rounded-xl glass-section">
+                <h2 class="text-3xl font-extrabold mb-4 text-cyan-300 border-b pb-2 border-cyan-700">Vis menu's</h2>
+                <div class="space-y-3">
+
+                    <div class="flex justify-between items-center p-3 rounded-xl glass-item">
+                        <p class="font-semibold text-base mr-2 flex-grow">2 tilapai + patat + salade + drinken + 2
+                            sauzen</p>
+                        <div
+                            class="py-1 w-[80px] text-center rounded-full bg-cyan-600 font-extrabold text-sm text-white shadow-inner flex-shrink-0">
+                            € 13,00</div>
+                    </div>
+                    <div class="flex justify-between items-center p-3 rounded-xl glass-item">
+                        <p class="font-semibold text-base mr-2 flex-grow">Kibbeling + patat + salade + drinken + 2
+                            sauzen</p>
+                        <div
+                            class="py-1 w-[80px] text-center rounded-full bg-cyan-600 font-extrabold text-sm text-white shadow-inner flex-shrink-0">
+                            € 12,50</div>
+                    </div>
+                    <div class="flex justify-between items-center p-3 rounded-xl glass-item">
+                        <p class="font-semibold text-base mr-2 flex-grow">Pangafilet + patat + salade + drinken + 2
+                            sauzen</p>
+                        <div
+                            class="py-1 w-[80px] text-center rounded-full bg-cyan-600 font-extrabold text-sm text-white shadow-inner flex-shrink-0">
+                            € 13,00</div>
+                    </div>
+                    <div class="flex justify-between items-center p-3 rounded-xl glass-item">
+                        <p class="font-semibold text-base mr-2 flex-grow">2 lekkerbek + patat + salade + drinken + 2
+                            sauzen</p>
+                        <div
+                            class="py-1 w-[80px] text-center rounded-full bg-cyan-600 font-extrabold text-sm text-white shadow-inner flex-shrink-0">
+                            € 13,00</div>
+                    </div>
+                    <div class="flex justify-between items-center p-3 rounded-xl glass-item">
+                        <p class="font-semibold text-base mr-2 flex-grow">3 sliptong + patat + salade + drinken + 2
+                            sauzen</p>
+                        <div
+                            class="py-1 w-[80px] text-center rounded-full bg-cyan-600 font-extrabold text-sm text-white shadow-inner flex-shrink-0">
+                            € 16,00</div>
+                    </div>
+                    <div class="flex justify-between items-center p-3 rounded-xl glass-item">
+                        <p class="font-semibold text-base mr-2 flex-grow">Calamaris + patat + salade + drinken + 2
+                            sauzen</p>
+                        <div
+                            class="py-1 w-[80px] text-center rounded-full bg-cyan-600 font-extrabold text-sm text-white shadow-inner flex-shrink-0">
+                            € 13,50</div>
+                    </div>
+                    <div class="flex justify-between items-center p-3 rounded-xl glass-item">
+                        <p class="font-semibold text-base mr-2 flex-grow">Ansjovis + patat + salade + drinken + 2 sauzen
+                        </p>
+                        <div
+                            class="py-1 w-[80px] text-center rounded-full bg-cyan-600 font-extrabold text-sm text-white shadow-inner flex-shrink-0">
+                            € 13,00</div>
+                    </div>
+                    <div class="flex justify-between items-center p-3 rounded-xl glass-item">
+                        <p class="font-semibold text-base mr-2 flex-grow">Mosselen + patat + salade + drinken + 2 sauzen
+                        </p>
+                        <div
+                            class="py-1 w-[80px] text-center rounded-full bg-cyan-600 font-extrabold text-sm text-white shadow-inner flex-shrink-0">
+                            € 13,50</div>
+                    </div>
+                    <div class="flex justify-between items-center p-3 rounded-xl glass-item">
+                        <p class="font-semibold text-base mr-2 flex-grow">Surimi + patat + salade + drinken + 2 sauzen
+                        </p>
+                        <div
+                            class="py-1 w-[80px] text-center rounded-full bg-cyan-600 font-extrabold text-sm text-white shadow-inner flex-shrink-0">
+                            € 13,50</div>
+                    </div>
+                    <div class="flex justify-between items-center p-3 rounded-xl glass-item">
+                        <p class="font-semibold text-base mr-2 flex-grow">Gamba's + patat + salade + drinken + 2 sauzen
+                        </p>
+                        <div
+                            class="py-1 w-[80px] text-center rounded-full bg-cyan-600 font-extrabold text-sm text-white shadow-inner flex-shrink-0">
+                            € 15,00</div>
+                    </div>
+                    <div class="flex justify-between items-center p-3 rounded-xl glass-item">
+                        <p class="font-semibold text-base mr-2 flex-grow">Tijgergarnalen + patat + salade + drinken + 2
+                            sauzen</p>
+                        <div
+                            class="py-1 w-[80px] text-center rounded-full bg-cyan-600 font-extrabold text-sm text-white shadow-inner flex-shrink-0">
+                            € 15,00</div>
+                    </div>
+                    <div class="flex justify-between items-center p-3 rounded-xl glass-item">
+                        <p class="font-semibold text-base mr-2 flex-grow">Dorado + patat + salade + drinken + 2 sauzen
+                        </p>
+                        <div
+                            class="py-1 w-[80px] text-center rounded-full bg-cyan-600 font-extrabold text-sm text-white shadow-inner flex-shrink-0">
+                            € 15,00</div>
+                    </div>
+                    <div class="flex justify-between items-center p-3 rounded-xl glass-item">
+                        <p class="font-semibold text-base mr-2 flex-grow">Zeebaars + patat + salade + drinken + 2 sauzen
+                        </p>
+                        <div
+                            class="py-1 w-[80px] text-center rounded-full bg-cyan-600 font-extrabold text-sm text-white shadow-inner flex-shrink-0">
+                            € 15,00</div>
+                    </div>
+                    <div class="flex justify-between items-center p-3 rounded-xl glass-item">
+                        <p class="font-semibold text-base mr-2 flex-grow">Zalm + patat + salade + drinken + 2 sauzen</p>
+                        <div
+                            class="py-1 w-[80px] text-center rounded-full bg-cyan-600 font-extrabold text-sm text-white shadow-inner flex-shrink-0">
+                            € 16,00</div>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- 2. Fish & Chips Combos -->
+            <section class="p-5 rounded-xl glass-section">
+                <h2 class="text-3xl font-extrabold mb-4 text-cyan-300 border-b pb-2 border-cyan-700">Fish & Chips</h2>
+                <div class="space-y-3">
+
+                    <div class="flex justify-between items-center p-3 rounded-xl glass-item">
+                        <p class="font-semibold text-base mr-2 flex-grow">Kibbeling + patat + 1 saus</p>
+                        <div
+                            class="py-1 w-[80px] text-center rounded-full bg-cyan-600 font-extrabold text-sm text-white shadow-inner flex-shrink-0">
+                            € 8,50</div>
+                    </div>
+                    <div class="flex justify-between items-center p-3 rounded-xl glass-item">
+                        <p class="font-semibold text-base mr-2 flex-grow">Lekkerbek + patat + 1 saus</p>
+                        <div
+                            class="py-1 w-[80px] text-center rounded-full bg-cyan-600 font-extrabold text-sm text-white shadow-inner flex-shrink-0">
+                            € 8,50</div>
+                    </div>
+                    <div class="flex justify-between items-center p-3 rounded-xl glass-item">
+                        <p class="font-semibold text-base mr-2 flex-grow">Calamaris + patat + 1 saus</p>
+                        <div
+                            class="py-1 w-[80px] text-center rounded-full bg-cyan-600 font-extrabold text-sm text-white shadow-inner flex-shrink-0">
+                            € 8,50</div>
+                    </div>
+                    <div class="flex justify-between items-center p-3 rounded-xl glass-item">
+                        <p class="font-semibold text-base mr-2 flex-grow">Mosselen + patat + 1 saus</p>
+                        <div
+                            class="py-1 w-[80px] text-center rounded-full bg-cyan-600 font-extrabold text-sm text-white shadow-inner flex-shrink-0">
+                            € 8,50</div>
+                    </div>
+                    <div class="flex justify-between items-center p-3 rounded-xl glass-item">
+                        <p class="font-semibold text-base mr-2 flex-grow">Surimi + patat + 1 saus</p>
+                        <div
+                            class="py-1 w-[80px] text-center rounded-full bg-cyan-600 font-extrabold text-sm text-white shadow-inner flex-shrink-0">
+                            € 8,50</div>
+                    </div>
+                    <div class="flex justify-between items-center p-3 rounded-xl glass-item">
+                        <p class="font-semibold text-base mr-2 flex-grow">Gamba's + patat + 1 saus</p>
+                        <div
+                            class="py-1 w-[80px] text-center rounded-full bg-cyan-600 font-extrabold text-sm text-white shadow-inner flex-shrink-0">
+                            € 9,50</div>
+                    </div>
+                    <div class="flex justify-between items-center p-3 rounded-xl glass-item">
+                        <p class="font-semibold text-base mr-2 flex-grow">Tijgergarnalen + patat + 1 saus</p>
+                        <div
+                            class="py-1 w-[80px] text-center rounded-full bg-cyan-600 font-extrabold text-sm text-white shadow-inner flex-shrink-0">
+                            € 11,00</div>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- 3. Kibbeling (voorheen Portie vis - Kibbeling) -->
+            <section class="p-5 rounded-xl glass-section">
+                <h2 class="text-3xl font-extrabold mb-4 text-cyan-300 border-b pb-2 border-cyan-700">Kibbeling</h2>
+                <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-2 gap-x-4 gap-y-3">
+
+                    <div class="flex justify-between items-center p-3 rounded-xl glass-item  md:col-span-1 col-span-2 ">
+                        <p class="ont-semibold">Kibbeling - 250 G</p>
+                        <div
+                            class="py-1 w-[80px] text-center rounded-full bg-cyan-700 font-extrabold text-sm text-white shadow-inner flex-shrink-0">
+                            € 6,00</div>
+                    </div>
+                    <div class="flex justify-between items-center p-3 rounded-xl glass-item  md:col-span-1 col-span-2">
+                        <p class="ont-semibold">Kibbeling - 300 G</p>
+                        <div
+                            class="py-1 w-[80px] text-center rounded-full bg-cyan-700 font-extrabold text-sm text-white shadow-inner flex-shrink-0">
+                            € 7,00</div>
+                    </div>
+                    <div class="flex justify-between items-center p-3 rounded-xl glass-item md:col-span-1 col-span-2">
+                        <p class="ont-semibold">Kibbeling - 500 G</p>
+                        <div
+                            class="py-1 w-[80px] text-center rounded-full bg-cyan-700 font-extrabold text-sm text-white shadow-inner flex-shrink-0">
+                            € 11,00</div>
+                    </div>
+                    <div class="flex justify-between items-center p-3 rounded-xl glass-item col-span-2 md:col-span-1">
+                        <p class="ont-semibold">Kibbeling - 750 G</p>
+                        <div
+                            class="py-1 w-[80px] text-center rounded-full bg-cyan-700 font-extrabold text-sm text-white shadow-inner flex-shrink-0">
+                            € 16,50</div>
+                    </div>
+                    <div class="flex justify-between items-center p-3 rounded-xl glass-item col-span-2 md:col-span-1">
+                        <p class="font-semibold text-lg">Kibbeling - 1000 G + patat</p>
+                        <div
+                            class="py-1 w-[80px] text-center rounded-full bg-cyan-700 font-extrabold text-sm text-white shadow-inner flex-shrink-0">
+                            € 23,50</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 4. Kabeljauw Kibbeling (voorheen Kabeljauw Kibbeling (Cod)) -->
+            <section class="p-5 rounded-xl glass-section">
+                <h2 class="text-3xl font-extrabold mb-4 text-cyan-300 border-b pb-2 border-cyan-700">Kabeljauw Kibbeling
+                </h2>
+                <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-2 gap-x-4 gap-y-3">
+                    <div class="flex justify-between items-center p-3 rounded-xl glass-item  md:col-span-1 col-span-2">
+                        <p class="ont-semibold">Kabeljauw Kibbeling - 250 G</p>
+                        <div
+                            class="py-1 w-[80px] text-center rounded-full bg-cyan-500 font-extrabold text-sm text-white shadow-inner flex-shrink-0">
+                            € 7,00</div>
+                    </div>
+                    <div class="flex justify-between items-center p-3 rounded-xl glass-item  md:col-span-1 col-span-2">
+                        <p class="ont-semibold">Kabeljauw Kibbeling - 300 G</p>
+                        <div
+                            class="py-1 w-[80px] text-center rounded-full bg-cyan-500 font-extrabold text-sm text-white shadow-inner flex-shrink-0">
+                            € 8,00</div>
+                    </div>
+                    <div class="flex justify-between items-center p-3 rounded-xl glass-item md:col-span-1 col-span-2">
+                        <p class="ont-semibold">Kabeljauw Kibbeling - 500 G</p>
+                        <div
+                            class="py-1 w-[80px] text-center rounded-full bg-cyan-500 font-extrabold text-sm text-white shadow-inner flex-shrink-0">
+                            € 13,00</div>
+                    </div>
+                    <div class="flex justify-between items-center p-3 rounded-xl glass-item col-span-2 md:col-span-1">
+                        <p class="ont-semibold">Kabeljauw Kibbeling - 750 G</p>
+                        <div
+                            class="py-1 w-[80px] text-center rounded-full bg-cyan-500 font-extrabold text-sm text-white shadow-inner flex-shrink-0">
+                            € 18,50</div>
+                    </div>
+                    <div class="flex justify-between items-center p-3 rounded-xl glass-item col-span-2 md:col-span-1">
+                        <p class="ont-semibold">Kabeljauw Kibbeling - 1000 G</p>
+                        <div
+                            class="py-1 w-[80px] text-center rounded-full bg-cyan-500 font-extrabold text-sm text-white shadow-inner flex-shrink-0">
+                            € 24,00</div>
+                    </div>
+                    <div class="flex justify-between items-center p-3 rounded-xl glass-item col-span-2 md:col-span-1">
+                        <p class="font-semibold text-lg">Kabeljauw Kibbeling - 1000 G + patat</p>
+                        <div
+                            class="py-1 w-[80px] text-center rounded-full bg-cyan-500 font-extrabold text-sm text-white shadow-inner flex-shrink-0">
+                            € 26,00</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 5. Portie vis (voorheen Portie vis (Overige)) -->
+            <section class="p-5 rounded-xl glass-section">
+                <h2 class="text-3xl font-extrabold mb-4 text-cyan-300 border-b pb-2 border-cyan-700">Portie vis</h2>
+                <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-2 gap-x-4 gap-y-3">
+
+                    <div class="flex justify-between items-center p-3 rounded-xl glass-item  md:col-span-1 col-span-2">
+                        <p class="ont-semibold">Lekkerbek (per stuk)</p>
+                        <div
+                            class="py-1 w-[80px] text-center rounded-full bg-cyan-600 font-extrabold text-sm text-white shadow-inner flex-shrink-0">
+                            € 3,00</div>
+                    </div>
+                    <div class="flex justify-between items-center p-3 rounded-xl glass-item  md:col-span-1 col-span-2">
+                        <p class="ont-semibold">Lekkerbek 3 stuks</p>
+                        <div
+                            class="py-1 w-[80px] text-center rounded-full bg-cyan-600 font-extrabold text-sm text-white shadow-inner flex-shrink-0">
+                            € 8,50</div>
+                    </div>
+                    <div class="flex justify-between items-center p-3 rounded-xl glass-item  md:col-span-1 col-span-2">
+                        <p class="ont-semibold">Calamaris - 250 G</p>
+                        <div
+                            class="py-1 w-[80px] text-center rounded-full bg-cyan-600 font-extrabold text-sm text-white shadow-inner flex-shrink-0">
+                            € 7,00</div>
+                    </div>
+                    <div class="flex justify-between items-center p-3 rounded-xl glass-item  md:col-span-1 col-span-2">
+                        <p class="ont-semibold">Calamaris - 500 G</p>
+                        <div
+                            class="py-1 w-[80px] text-center rounded-full bg-cyan-600 font-extrabold text-sm text-white shadow-inner flex-shrink-0">
+                            € 13,00</div>
+                    </div>
+                    <div class="flex justify-between items-center p-3 rounded-xl glass-item  md:col-span-1 col-span-2">
+                        <p class="ont-semibold">Tijgergarnalen - 250 G</p>
+                        <div
+                            class="py-1 w-[80px] text-center rounded-full bg-cyan-600 font-extrabold text-sm text-white shadow-inner flex-shrink-0">
+                            € 8,50</div>
+                    </div>
+                    <div class="flex justify-between items-center p-3 rounded-xl glass-item  md:col-span-1 col-span-2">
+                        <p class="ont-semibold">Staartgarnalen - 250 G</p>
+                        <div
+                            class="py-1 w-[80px] text-center rounded-full bg-cyan-600 font-extrabold text-sm text-white shadow-inner flex-shrink-0">
+                            € 8,50</div>
+                    </div>
+                    <div class="flex justify-between items-center p-3 rounded-xl glass-item  md:col-span-1 col-span-2">
+                        <p class="ont-semibold">Surimi garnalen - 250 G</p>
+                        <div
+                            class="py-1 w-[80px] text-center rounded-full bg-cyan-600 font-extrabold text-sm text-white shadow-inner flex-shrink-0">
+                            € 7,00</div>
+                    </div>
+                    <div class="flex justify-between items-center p-3 rounded-xl glass-item  md:col-span-1 col-span-2">
+                        <p class="ont-semibold">Surimi garnalen - 500 G</p>
+                        <div
+                            class="py-1 w-[80px] text-center rounded-full bg-cyan-600 font-extrabold text-sm text-white shadow-inner flex-shrink-0">
+                            € 13,00</div>
+                    </div>
+                    <div class="flex justify-between items-center p-3 rounded-xl glass-item  md:col-span-1 col-span-2">
+                        <p class="ont-semibold">Octopus - 250 G</p>
+                        <div
+                            class="py-1 w-[80px] text-center rounded-full bg-cyan-600 font-extrabold text-sm text-white shadow-inner flex-shrink-0">
+                            € 7,50</div>
+                    </div>
+                    <div class="flex justify-between items-center p-3 rounded-xl glass-item  md:col-span-1 col-span-2">
+                        <p class="ont-semibold">Sepia - 250 G</p>
+                        <div
+                            class="py-1 w-[80px] text-center rounded-full bg-cyan-600 font-extrabold text-sm text-white shadow-inner flex-shrink-0">
+                            € 7,50</div>
+                    </div>
+                    <div class="flex justify-between items-center p-3 rounded-xl glass-item  md:col-span-1 col-span-2">
+                        <p class="ont-semibold">Mosselen - 250 G</p>
+                        <div
+                            class="py-1 w-[80px] text-center rounded-full bg-cyan-600 font-extrabold text-sm text-white shadow-inner flex-shrink-0">
+                            € 7,00</div>
+                    </div>
+                    <div class="flex justify-between items-center p-3 rounded-xl glass-item  md:col-span-1 col-span-2">
+                        <p class="ont-semibold">Mosselen - 500 G</p>
+                        <div
+                            class="py-1 w-[80px] text-center rounded-full bg-cyan-600 font-extrabold text-sm text-white shadow-inner flex-shrink-0">
+                            € 13,00</div>
+                    </div>
+                    <div class="flex justify-between items-center p-3 rounded-xl glass-item  md:col-span-1 col-span-2">
+                        <p class="ont-semibold">Visfriet - 250 G</p>
+                        <div
+                            class="py-1 w-[80px] text-center rounded-full bg-cyan-600 font-extrabold text-sm text-white shadow-inner flex-shrink-0">
+                            € 6,50</div>
+                    </div>
+                    <div class="flex justify-between items-center p-3 rounded-xl glass-item  md:col-span-1 col-span-2">
+                        <p class="ont-semibold">Visfriet - 500 G</p>
+                        <div
+                            class="py-1 w-[80px] text-center rounded-full bg-cyan-600 font-extrabold text-sm text-white shadow-inner flex-shrink-0">
+                            € 13,00</div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="max-w-3xl mx-auto p-4 text-center text-gray-500 text-sm">
+        &copy; 2025 Vuurplaat Vis — Alle rechten voorbehouden
+    </footer>
+</body>
+
+</html>
